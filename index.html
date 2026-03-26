@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Base.vn - Báo cáo Chiến lược & Go-To-Market BaseCRM</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        base: {
+                            blue: '#0052CC',
+                            dark: '#172B4D',
+                            light: '#F4F5F7',
+                            accent: '#00B8D9'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        .gradient-text {
+            background: linear-gradient(90deg, #0052CC, #00B8D9);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white/90 backdrop-blur-md z-50 border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex-shrink-0 flex items-center gap-2">
+                    <i class="ph-fill ph-circles-four text-3xl text-base-blue"></i>
+                    <span class="font-bold text-xl text-base-dark tracking-tight">Base Strategy <span class="text-xs bg-blue-100 text-base-blue px-2 py-1 rounded-full ml-1">2025</span></span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#market" class="text-sm font-medium text-gray-600 hover:text-base-blue transition">Thị trường</a>
+                    <a href="#core" class="text-sm font-medium text-gray-600 hover:text-base-blue transition">Vị thế & Triết lý</a>
+                    <a href="#competitors" class="text-sm font-medium text-gray-600 hover:text-base-blue transition">Đối thủ</a>
+                    <a href="#gtm" class="text-sm font-medium text-white bg-base-blue px-4 py-2 rounded-lg hover:bg-blue-700 transition">BaseCRM GTM</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 bg-base-dark text-white relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]"></div>
+        <div class="absolute top-0 right-0 -mt-20 -mr-20 w-80 h-80 bg-base-blue rounded-full blur-3xl opacity-30"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <span class="inline-block py-1 px-3 rounded-full bg-white/10 border border-white/20 text-sm font-semibold text-blue-200 mb-6">
+                Tài liệu Phân tích chuyên sâu & Case Study RBD 2025
+            </span>
+            <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight mb-6 leading-tight">
+                Giải mã Nền tảng <span class="text-base-accent">Base.vn</span> <br /> & Chiến lược <span class="text-base-accent">BaseCRM</span>
+            </h1>
+            <p class="mt-4 text-xl text-gray-300 max-w-3xl mx-auto mb-10">
+                Từ nền tảng quản trị vi dịch vụ hàng đầu Việt Nam đến chiến lược Go-To-Market bứt phá doanh thu trong kỷ nguyên "Tăng trưởng" của các doanh nghiệp SME.
+            </p>
+            
+            <!-- Quick Stats -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto mt-12">
+                <div class="bg-white/5 border border-white/10 p-4 rounded-xl backdrop-blur-sm">
+                    <p class="text-3xl font-bold text-white">860.5<span class="text-lg text-base-accent">M$</span></p>
+                    <p class="text-sm text-gray-400 mt-1">Quy mô SaaS VN (2024)</p>
+                </div>
+                <div class="bg-white/5 border border-white/10 p-4 rounded-xl backdrop-blur-sm">
+                    <p class="text-3xl font-bold text-white">10.12<span class="text-lg text-base-accent">%</span></p>
+                    <p class="text-sm text-gray-400 mt-1">Tốc độ tăng trưởng (CAGR)</p>
+                </div>
+                <div class="bg-white/5 border border-white/10 p-4 rounded-xl backdrop-blur-sm">
+                    <p class="text-3xl font-bold text-white">10,000<span class="text-lg text-base-accent">+</span></p>
+                    <p class="text-sm text-gray-400 mt-1">Doanh nghiệp sử dụng</p>
+                </div>
+                <div class="bg-white/5 border border-white/10 p-4 rounded-xl backdrop-blur-sm">
+                    <p class="text-3xl font-bold text-white">60<span class="text-lg text-base-accent">+</span></p>
+                    <p class="text-sm text-gray-400 mt-1">Ứng dụng chuyên biệt</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Phần 1: Tổng quan thị trường -->
+    <section id="market" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-base-dark">1. Bối cảnh Thị trường SaaS Việt Nam</h2>
+                <p class="mt-4 text-lg text-gray-600">Sự bùng nổ của đám mây và bài toán hợp nhất dữ liệu.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="space-y-6">
+                    <div class="flex gap-4">
+                        <div class="flex-shrink-0 w-12 h-12 bg-blue-100 text-base-blue rounded-xl flex items-center justify-center text-2xl">
+                            <i class="ph ph-trend-up"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-900">Sự dịch chuyển nhu cầu (2024+)</h3>
+                            <p class="mt-2 text-gray-600">Giai đoạn 2017-2023 tập trung vào tối ưu chi phí (nhân sự, công việc). Từ 2024, trọng tâm chuyển sang <strong>"Tăng trưởng doanh thu"</strong>. Phân khúc CRM dự báo đạt 74.73 triệu USD (CAGR 15.5%).</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="flex-shrink-0 w-12 h-12 bg-blue-100 text-base-blue rounded-xl flex items-center justify-center text-2xl">
+                            <i class="ph ph-lightning"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-900">Động lực thị trường</h3>
+                            <p class="mt-2 text-gray-600">(1) Nỗ lực chuyển đổi số quốc gia. (2) Tích hợp AI & Tự động hóa. (3) Xu hướng Cloud-first ở tệp SME để tiết kiệm chi phí ban đầu.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-orange-50 border border-orange-200 rounded-2xl p-8 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 text-orange-200 text-9xl -mt-8 -mr-8 opacity-50"><i class="ph ph-warning-circle"></i></div>
+                    <h3 class="text-2xl font-bold text-orange-800 mb-4 relative z-10">Vấn đề "SaaS Sprawl" (Phình to nền tảng)</h3>
+                    <p class="text-orange-900 mb-4 relative z-10">Một doanh nghiệp trung bình đang phải sử dụng tới <strong>106 ứng dụng khác nhau</strong>.</p>
+                    <ul class="space-y-3 relative z-10">
+                        <li class="flex items-start gap-2 text-orange-800"><i class="ph-fill ph-x-circle text-orange-500 mt-1"></i> Gây ra tình trạng đứt gãy dữ liệu (ốc đảo dữ liệu).</li>
+                        <li class="flex items-start gap-2 text-orange-800"><i class="ph-fill ph-x-circle text-orange-500 mt-1"></i> Phát sinh chi phí chìm khổng lồ.</li>
+                        <li class="flex items-start gap-2 text-green-800 mt-4 font-semibold"><i class="ph-fill ph-check-circle text-green-600 mt-1"></i> Mở ra "thiên thời" cho các nền tảng All-in-one / Unified Platform như Base.vn.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Phần 2: Vị thế & Triết lý Base -->
+    <section id="core" class="py-20 bg-gray-50 border-y border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-base-dark">2. Nền tảng & Lợi thế cạnh tranh của Base.vn</h2>
+                <p class="mt-4 text-lg text-gray-600">Kiến trúc khác biệt và sự hậu thuẫn từ gã khổng lồ.</p>
+            </div>
+
+            <div class="grid md:grid-cols-4 gap-6">
+                <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md transition border border-gray-100">
+                    <div class="w-12 h-12 bg-blue-50 text-base-blue rounded-lg flex items-center justify-center text-2xl mb-4"><i class="ph ph-puzzle-piece"></i></div>
+                    <h3 class="font-bold text-lg mb-2">Kiến trúc Micro-services</h3>
+                    <p class="text-sm text-gray-600">Phân rã thành hơn 60 app chuyên biệt (Work+, HRM+, Info+, Finance+, CRM). Triển khai linh hoạt, không sụp đổ toàn hệ thống khi 1 module lỗi.</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md transition border border-gray-100">
+                    <div class="w-12 h-12 bg-purple-50 text-purple-600 rounded-lg flex items-center justify-center text-2xl mb-4"><i class="ph ph-plug"></i></div>
+                    <h3 class="font-bold text-lg mb-2">Hệ sinh thái Open API</h3>
+                    <p class="text-sm text-gray-600">Đóng vai trò lõi trung tâm. Dễ dàng kết nối với ERP di sản, WMS, Make.com thay vì cố gắng ôm đồm tự xây mọi thứ nguyên khối.</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md transition border border-gray-100">
+                    <div class="w-12 h-12 bg-green-50 text-green-600 rounded-lg flex items-center justify-center text-2xl mb-4"><i class="ph ph-handshake"></i></div>
+                    <h3 class="font-bold text-lg mb-2">Đòn bẩy M&A từ FPT</h3>
+                    <p class="text-sm text-gray-600">Tiếp cận 800K SME của FPT, mạng lưới 26 quốc gia, và đặc biệt là thừa hưởng công nghệ lõi FPT.AI (Agentic AI).</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md transition border border-gray-100">
+                    <div class="w-12 h-12 bg-yellow-50 text-yellow-600 rounded-lg flex items-center justify-center text-2xl mb-4"><i class="ph ph-tag"></i></div>
+                    <h3 class="font-bold text-lg mb-2">Mô hình Tiered Pricing</h3>
+                    <p class="text-sm text-gray-600">Định giá phân tầng theo gói (Starter, Growth, Business) kích thích "hiệu ứng mạng lưới", khuyến khích đưa toàn bộ nhân sự lên app thay vì tính theo User.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Phần 3: Phân tích Đối thủ -->
+    <section id="competitors" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-base-dark">3. Bản đồ Cạnh tranh</h2>
+                <p class="mt-4 text-gray-600">So sánh sức mạnh của Base.vn với các nhóm đối thủ trên thị trường.</p>
+            </div>
+
+            <!-- Accordion Container -->
+            <div class="space-y-4">
+                
+                <!-- Đối thủ 1: MISA -->
+                <div class="border border-gray-200 rounded-xl overflow-hidden bg-white">
+                    <button class="w-full px-6 py-4 text-left font-bold flex justify-between items-center bg-gray-50 hover:bg-gray-100 transition focus:outline-none" onclick="toggleAcc('acc1')">
+                        <span class="flex items-center gap-3"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Logo_MISA_m%E1%BB%9Bi.png/320px-Logo_MISA_m%E1%BB%9Bi.png" class="h-6 object-contain" alt="Misa" onerror="this.style.display='none'"> 1. So với MISA AMIS (Quản trị tổng thể)</span>
+                        <i class="ph ph-caret-down transition-transform duration-300" id="icon-acc1"></i>
+                    </button>
+                    <div id="content-acc1" class="hidden px-6 py-4 border-t border-gray-200">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <h4 class="text-blue-700 font-semibold mb-2 flex items-center gap-2"><i class="ph-fill ph-check-circle"></i> Điểm mạnh của Base</h4>
+                                <ul class="list-disc pl-5 text-sm text-gray-700 space-y-1">
+                                    <li><strong>Kiến trúc & Trải nghiệm:</strong> Micro-services linh hoạt. UX/UI hiện đại, workflow tự động hóa mạnh mẽ. Tránh rủi ro hệ thống (triển khai đến đâu mua đến đó).</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4 class="text-red-700 font-semibold mb-2 flex items-center gap-2"><i class="ph-fill ph-x-circle"></i> Điểm yếu của Base</h4>
+                                <ul class="list-disc pl-5 text-sm text-gray-700 space-y-1">
+                                    <li><strong>Độ sâu Kế toán/Thuế:</strong> MISA có DNA lâu đời, xử lý chứng từ lớn, báo cáo thuế nhà nước tốt hơn. Base Finance+ chỉ mạnh về dòng tiền Real-time.</li>
+                                    <li><strong>Chi phí:</strong> Base khởi điểm cao hơn (Starter 450K/tháng) so với MISA (80K-160K/user/tháng).</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Đối thủ 2: 1Office -->
+                <div class="border border-gray-200 rounded-xl overflow-hidden bg-white">
+                    <button class="w-full px-6 py-4 text-left font-bold flex justify-between items-center bg-gray-50 hover:bg-gray-100 transition focus:outline-none" onclick="toggleAcc('acc2')">
+                        <span class="flex items-center gap-3"><span class="bg-gray-800 text-white px-2 py-1 rounded text-xs">1OFFICE</span> 2. So với 1Office (All-in-one nguyên khối)</span>
+                        <i class="ph ph-caret-down transition-transform duration-300" id="icon-acc2"></i>
+                    </button>
+                    <div id="content-acc2" class="hidden px-6 py-4 border-t border-gray-200">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <h4 class="text-blue-700 font-semibold mb-2 flex items-center gap-2"><i class="ph-fill ph-check-circle"></i> Điểm mạnh của Base</h4>
+                                <ul class="list-disc pl-5 text-sm text-gray-700 space-y-1">
+                                    <li><strong>Phí khởi tạo:</strong> Không thu phí khởi tạo (1Office thu 5-25 triệu). Base chủ yếu thu phí thuê bao.</li>
+                                    <li><strong>Linh hoạt hệ thống:</strong> Dùng API mở kết nối 3rd party dễ dàng hơn 1Office (kiến trúc Monolithic định hình sẵn).</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4 class="text-red-700 font-semibold mb-2 flex items-center gap-2"><i class="ph-fill ph-x-circle"></i> Điểm yếu của Base</h4>
+                                <ul class="list-disc pl-5 text-sm text-gray-700 space-y-1">
+                                    <li><strong>Nghịch lý định giá SME:</strong> 1Office tính theo User (40-150K). Base định giá theo gói. SME dùng ít tính năng cảm thấy Base đắt và lãng phí.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Đối thủ 3: FastWork -->
+                <div class="border border-gray-200 rounded-xl overflow-hidden bg-white">
+                    <button class="w-full px-6 py-4 text-left font-bold flex justify-between items-center bg-gray-50 hover:bg-gray-100 transition focus:outline-none" onclick="toggleAcc('acc3')">
+                        <span>3. So với FastWork (Nền tảng giá rẻ)</span>
+                        <i class="ph ph-caret-down transition-transform duration-300" id="icon-acc3"></i>
+                    </button>
+                    <div id="content-acc3" class="hidden px-6 py-4 border-t border-gray-200">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <h4 class="text-blue-700 font-semibold mb-2 flex items-center gap-2"><i class="ph-fill ph-check-circle"></i> Điểm mạnh của Base</h4>
+                                <ul class="list-disc pl-5 text-sm text-gray-700 space-y-1">
+                                    <li>Nổi bật về tính tổng thể (60+ app) và độ chuyên sâu (Best-in-class). Phù hợp doanh nghiệp vừa/lớn muốn scale up.</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4 class="text-red-700 font-semibold mb-2 flex items-center gap-2"><i class="ph-fill ph-x-circle"></i> Điểm yếu của Base</h4>
+                                <ul class="list-disc pl-5 text-sm text-gray-700 space-y-1">
+                                    <li>Kém cạnh tranh về giá ở phân khúc siêu nhỏ. FastWork có lợi thế giá cực rẻ (~45K-100K/người cho bộ 4 phân hệ).</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Đối thủ 4: Bravo ERP -->
+                <div class="border border-gray-200 rounded-xl overflow-hidden bg-white">
+                    <button class="w-full px-6 py-4 text-left font-bold flex justify-between items-center bg-gray-50 hover:bg-gray-100 transition focus:outline-none" onclick="toggleAcc('acc4')">
+                        <span>4. So với Bravo ERP (Truyền thống)</span>
+                        <i class="ph ph-caret-down transition-transform duration-300" id="icon-acc4"></i>
+                    </button>
+                    <div id="content-acc4" class="hidden px-6 py-4 border-t border-gray-200">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <h4 class="text-blue-700 font-semibold mb-2 flex items-center gap-2"><i class="ph-fill ph-check-circle"></i> Điểm mạnh của Base</h4>
+                                <ul class="list-disc pl-5 text-sm text-gray-700 space-y-1">
+                                    <li>SaaS đám mây, triển khai nhanh, không cần bảo trì máy chủ vật lý, chi phí ban đầu thấp.</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4 class="text-red-700 font-semibold mb-2 flex items-center gap-2"><i class="ph-fill ph-x-circle"></i> Điểm yếu của Base</h4>
+                                <ul class="list-disc pl-5 text-sm text-gray-700 space-y-1">
+                                    <li>Không thể tùy chỉnh (customize) "đo ni đóng giày" sâu sát cho quy trình sản xuất nặng/tập đoàn nhà nước như ERP truyền thống.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Đối thủ 5: CRM Nội địa -->
+                <div class="border border-gray-200 rounded-xl overflow-hidden bg-white">
+                    <button class="w-full px-6 py-4 text-left font-bold flex justify-between items-center bg-gray-50 hover:bg-gray-100 transition focus:outline-none" onclick="toggleAcc('acc5')">
+                        <span>5. So với Getfly, CRMVIET, Bizfly... (CRM Nội địa)</span>
+                        <i class="ph ph-caret-down transition-transform duration-300" id="icon-acc5"></i>
+                    </button>
+                    <div id="content-acc5" class="hidden px-6 py-4 border-t border-gray-200">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <h4 class="text-blue-700 font-semibold mb-2 flex items-center gap-2"><i class="ph-fill ph-check-circle"></i> Điểm mạnh của BaseCRM</h4>
+                                <ul class="list-disc pl-5 text-sm text-gray-700 space-y-1">
+                                    <li><strong>Unified Platform:</strong> Kết nối mượt mà với Work+, HRM+, Finance+.</li>
+                                    <li><strong>Sức mạnh AI:</strong> Chấm điểm lead, dự báo chốt deal, Speech-to-Text nhờ FPT.AI.</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4 class="text-red-700 font-semibold mb-2 flex items-center gap-2"><i class="ph-fill ph-x-circle"></i> Điểm yếu của BaseCRM</h4>
+                                <ul class="list-disc pl-5 text-sm text-gray-700 space-y-1">
+                                    <li><strong>Sinh sau đẻ muộn:</strong> Đang hoàn thiện, UX bị đánh giá là phức tạp so với các app đã cắm rễ lâu năm.</li>
+                                    <li><strong>Rào cản triển khai:</strong> Nặng tư duy bài bản, khó áp dụng cho cty chưa chuẩn hóa quy trình bán hàng.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Đối thủ 6: Global -->
+                <div class="border border-gray-200 rounded-xl overflow-hidden bg-white">
+                    <button class="w-full px-6 py-4 text-left font-bold flex justify-between items-center bg-gray-50 hover:bg-gray-100 transition focus:outline-none" onclick="toggleAcc('acc6')">
+                        <span>6. So với Salesforce, Zoho, Microsoft (Toàn cầu)</span>
+                        <i class="ph ph-caret-down transition-transform duration-300" id="icon-acc6"></i>
+                    </button>
+                    <div id="content-acc6" class="hidden px-6 py-4 border-t border-gray-200">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <h4 class="text-blue-700 font-semibold mb-2 flex items-center gap-2"><i class="ph-fill ph-check-circle"></i> Điểm mạnh của Base</h4>
+                                <ul class="list-disc pl-5 text-sm text-gray-700 space-y-1">
+                                    <li>Am hiểu bản địa, văn hóa, luật thuế/nhân sự VN.</li>
+                                    <li>Giá rẻ hơn. Tuân thủ Luật Dữ liệu số (lưu trữ trong nước).</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4 class="text-red-700 font-semibold mb-2 flex items-center gap-2"><i class="ph-fill ph-x-circle"></i> Điểm yếu của Base</h4>
+                                <ul class="list-disc pl-5 text-sm text-gray-700 space-y-1">
+                                    <li>Nguồn lực R&D nhỏ bé so với quốc tế.</li>
+                                    <li>Mức độ quốc tế hóa còn phụ thuộc mạng lưới FPT. Zoho One có gói trọn bộ rất cạnh tranh.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Phần 4: SWOT (Cơ hội & Thách thức) -->
+    <section class="py-16 bg-gray-50 border-t border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Cơ hội -->
+                <div class="bg-green-50 border border-green-200 p-8 rounded-2xl">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 bg-green-200 text-green-700 rounded-full flex items-center justify-center text-xl"><i class="ph-fill ph-rocket-launch"></i></div>
+                        <h3 class="text-2xl font-bold text-green-800">Cơ hội (Opportunities)</h3>
+                    </div>
+                    <ul class="space-y-4 text-green-900">
+                        <li class="flex items-start gap-3">
+                            <i class="ph-bold ph-check text-green-600 mt-1"></i>
+                            <span><strong>Dư địa khổng lồ:</strong> VN có ~800,000 DN, nhưng chỉ ~10% thực sự ứng dụng CRM/SaaS chuẩn.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="ph-bold ph-check text-green-600 mt-1"></i>
+                            <span><strong>Hệ sinh thái FPT:</strong> Khai thác tệp KH sẵn có, tiếp cận mạng lưới 26 quốc gia.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="ph-bold ph-check text-green-600 mt-1"></i>
+                            <span><strong>Làn sóng Agentic AI:</strong> Tích hợp AI tự hành sâu vào luồng công việc giúp tạo lợi thế cạnh tranh tuyệt đối.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Thách thức -->
+                <div class="bg-red-50 border border-red-200 p-8 rounded-2xl">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 bg-red-200 text-red-700 rounded-full flex items-center justify-center text-xl"><i class="ph-fill ph-warning-octagon"></i></div>
+                        <h3 class="text-2xl font-bold text-red-800">Thách thức (Threats)</h3>
+                    </div>
+                    <ul class="space-y-4 text-red-900">
+                        <li class="flex items-start gap-3">
+                            <i class="ph-bold ph-x text-red-600 mt-1"></i>
+                            <span><strong>Nghịch lý định giá:</strong> SME chưa chuẩn quy trình dùng ít tính năng nhưng phải trả gói cao, dễ dẫn đến Churn (rời bỏ).</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="ph-bold ph-x text-red-600 mt-1"></i>
+                            <span><strong>Sức ỳ tâm lý:</strong> Thói quen dùng Zalo/Excel, sự phản kháng của nhân viên với phần mềm gò bó.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="ph-bold ph-x text-red-600 mt-1"></i>
+                            <span><strong>Tuân thủ pháp lý:</strong> Áp lực chi phí từ Luật Bảo vệ dữ liệu cá nhân 2025 (yêu cầu khắt khe lưu trữ trong nước).</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Phần 5: BaseCRM GTM Strategy -->
+    <section id="gtm" class="py-20 bg-base-dark text-white relative overflow-hidden">
+        <div class="absolute inset-0 opacity-5 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')]"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-16">
+                <span class="bg-base-blue text-white px-4 py-1.5 rounded-full text-sm font-bold tracking-wider inline-block mb-4">CASE STUDY RBD 2025</span>
+                <h2 class="text-3xl md:text-5xl font-bold text-white mb-4">Thiết kế Chiến lược Go-To-Market cho BaseCRM</h2>
+                <p class="text-gray-300 text-lg max-w-3xl mx-auto">Trọng tâm chuyển dịch từ "Tối ưu chi phí" sang "Tăng trưởng doanh thu" trong bối cảnh cạnh tranh khốc liệt.</p>
+            </div>
+
+            <!-- GTM Grid -->
+            <div class="grid lg:grid-cols-2 gap-8">
+                
+                <!-- 1. Segmentation & ICP -->
+                <div class="bg-white/10 border border-white/20 p-8 rounded-2xl backdrop-blur-sm">
+                    <h3 class="text-2xl font-bold text-base-accent mb-4 flex items-center gap-2"><i class="ph-fill ph-target"></i> 1. Phân khúc & ICP</h3>
+                    <p class="text-gray-300 mb-4 text-sm">Tập trung doanh nghiệp B2B (FMCG, Bảo hiểm, BĐS, SaaS, Tài chính).</p>
+                    <div class="bg-black/30 p-4 rounded-xl border border-white/10">
+                        <h4 class="font-semibold text-white mb-2">Hồ sơ khách hàng lý tưởng (ICP):</h4>
+                        <ul class="text-sm text-gray-400 space-y-2">
+                            <li>• Quy mô: 20-300 nhân sự.</li>
+                            <li>• Đội Sale: 3-5+ người, chia theo khu vực/ngành.</li>
+                            <li>• Sản phẩm: B2B, giá trị cao, vòng đời chốt deal dài.</li>
+                            <li>• Mức độ trưởng thành số: Trung bình đến Cao.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 2. Value Proposition -->
+                <div class="bg-white/10 border border-white/20 p-8 rounded-2xl backdrop-blur-sm">
+                    <h3 class="text-2xl font-bold text-base-accent mb-4 flex items-center gap-2"><i class="ph-fill ph-star"></i> 2. Value Proposition (USP)</h3>
+                    <p class="text-gray-300 mb-4 text-sm">Định vị: Nền tảng hợp nhất (Unified Platform) gắn AI.</p>
+                    <ul class="space-y-3">
+                        <li class="flex items-start gap-3">
+                            <div class="w-6 h-6 rounded bg-blue-500/20 flex items-center justify-center shrink-0 mt-0.5"><i class="ph-bold ph-heart text-blue-400"></i></div>
+                            <span class="text-gray-300 text-sm"><strong>Winning by Love:</strong> Thiết kế riêng cho thói quen, văn hóa người Việt.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <div class="w-6 h-6 rounded bg-purple-500/20 flex items-center justify-center shrink-0 mt-0.5"><i class="ph-bold ph-arrows-merge text-purple-400"></i></div>
+                            <span class="text-gray-300 text-sm"><strong>Tích hợp không đứt gãy:</strong> Đồng bộ Work+ (Giao việc), HRM+ (Hoa hồng), Finance+ (Doanh thu).</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <div class="w-6 h-6 rounded bg-green-500/20 flex items-center justify-center shrink-0 mt-0.5"><i class="ph-bold ph-robot text-green-400"></i></div>
+                            <span class="text-gray-300 text-sm"><strong>AI Tiên phong (Agentic AI):</strong> AI Lead Scoring, Deal Forecast, Speech-to-Text.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- 3. Sales Engine -->
+                <div class="bg-white/10 border border-white/20 p-8 rounded-2xl backdrop-blur-sm lg:col-span-2">
+                    <h3 class="text-2xl font-bold text-base-accent mb-4 flex items-center gap-2"><i class="ph-fill ph-engine"></i> 3. Cấu trúc Bộ máy bán hàng (Sales Engine)</h3>
+                    <div class="grid md:grid-cols-3 gap-4">
+                        <div class="bg-black/20 p-4 rounded-xl border border-white/5">
+                            <h4 class="font-bold text-white text-center border-b border-white/10 pb-2 mb-3">SDR Team (Thu hút)</h4>
+                            <p class="text-xs text-gray-400 text-center">AI-SDR xử lý Inbound/Outbound. Lọc Lead & Đặt lịch Demo.</p>
+                        </div>
+                        <div class="bg-black/20 p-4 rounded-xl border border-white/5 relative">
+                            <i class="ph-bold ph-arrow-right absolute -left-4 top-1/2 -translate-y-1/2 text-gray-500 hidden md:block text-2xl"></i>
+                            <h4 class="font-bold text-white text-center border-b border-white/10 pb-2 mb-3">AE Team (Phát triển)</h4>
+                            <p class="text-xs text-gray-400 text-center">Chuyên gia giải pháp. Demo thực tế, đàm phán & Chốt Deal (SQL -> Won).</p>
+                        </div>
+                        <div class="bg-black/20 p-4 rounded-xl border border-white/5 relative">
+                            <i class="ph-bold ph-arrow-right absolute -left-4 top-1/2 -translate-y-1/2 text-gray-500 hidden md:block text-2xl"></i>
+                            <h4 class="font-bold text-white text-center border-b border-white/10 pb-2 mb-3">CS & Ops (Tăng trưởng)</h4>
+                            <p class="text-xs text-gray-400 text-center">Onboard, chống Churn. <strong>Revenue Growth:</strong> Up-sell, Cross-sell & Referral.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. GTM Motion & Market Twist -->
+                <div class="bg-gradient-to-br from-blue-900 to-base-dark border border-blue-500/30 p-8 rounded-2xl backdrop-blur-sm lg:col-span-2 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-64 h-64 bg-blue-500 rounded-full blur-[100px] opacity-20"></div>
+                    <div class="grid md:grid-cols-2 gap-8 relative z-10">
+                        <div>
+                            <h3 class="text-xl font-bold text-white mb-4 flex items-center gap-2"><i class="ph-fill ph-recycle"></i> Khung GTM & Phễu</h3>
+                            <p class="text-sm text-gray-300 mb-2"><strong>Mô hình Lai:</strong> Sales-led (SLG) + Product-led (PLG).</p>
+                            <p class="text-sm text-gray-300 mb-2"><strong>Flywheel:</strong> Attract → Engage → Convince → Retain → Expand → Refer.</p>
+                            <p class="text-sm text-gray-300"><strong>Phễu:</strong> MQL → PQL (Dùng thử) → SQL (Demo) → Deal → Adoption → Expansion.</p>
+                        </div>
+                        <div class="border-l border-white/10 pl-8">
+                            <h3 class="text-xl font-bold text-yellow-400 mb-4 flex items-center gap-2"><i class="ph-fill ph-arrows-clockwise"></i> Market Twist (Xoay trục)</h3>
+                            <p class="text-sm text-gray-300 mb-3">Chiến thuật ứng phó "Mùa đông Kinh tế" - Cắt giảm chi tiêu SaaS:</p>
+                            <ul class="text-sm text-gray-400 space-y-2 list-disc pl-4">
+                                <li><strong>Launch (Q3/25):</strong> Đánh nhanh Inbound/Outbound.</li>
+                                <li><strong>Post-Launch (Q4/25+):</strong> Chuyển 60% ngân sách vào <strong>Referral & Upsell</strong> từ tệp 10K KH cũ.</li>
+                                <li>Biến Team CS thành "Trung tâm điều phối tăng trưởng".</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 5. Metrics -->
+                <div class="bg-white/5 border border-white/10 p-6 rounded-xl backdrop-blur-sm lg:col-span-2 text-center">
+                    <h3 class="text-lg font-bold text-gray-200 mb-4">Hệ thống Đo lường (KPIs)</h3>
+                    <div class="flex flex-wrap justify-center gap-3">
+                        <span class="px-3 py-1 bg-white/10 rounded border border-white/5 text-xs text-gray-300">MQL -> PQL: 25%</span>
+                        <span class="px-3 py-1 bg-white/10 rounded border border-white/5 text-xs text-gray-300">SQL -> Paid: 20%</span>
+                        <span class="px-3 py-1 bg-white/10 rounded border border-white/5 text-xs text-gray-300">Onboarding < 2.5 ngày</span>
+                        <span class="px-3 py-1 bg-white/10 rounded border border-white/5 text-xs text-gray-300">CSAT >= 80%</span>
+                        <span class="px-3 py-1 bg-white/10 rounded border border-white/5 text-xs text-gray-300">NPS >= 30</span>
+                        <span class="px-3 py-1 bg-red-500/20 text-red-300 rounded border border-red-500/20 text-xs">Churn <= 5%</span>
+                        <span class="px-3 py-1 bg-green-500/20 text-green-300 rounded border border-green-500/20 text-xs">Break-even: Q2/2026-2027</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-8 text-center text-sm border-t border-gray-800">
+        <p>Báo cáo Chiến lược Base.vn & Case Study BaseCRM GTM. Tổng hợp và phân tích.</p>
+    </footer>
+
+    <!-- Script for Accordion -->
+    <script>
+        function toggleAcc(id) {
+            const content = document.getElementById('content-' + id);
+            const icon = document.getElementById('icon-' + id);
+            
+            if (content.classList.contains('hidden')) {
+                content.classList.remove('hidden');
+                icon.classList.add('rotate-180');
+            } else {
+                content.classList.add('hidden');
+                icon.classList.remove('rotate-180');
+            }
+        }
+    </script>
+</body>
+</html>
